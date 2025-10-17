@@ -23,3 +23,4 @@ This project is an **audit & assurance task**. It's a gap analysis project of th
 - `/notes`: folder that contains file with notes taken about the 2 frameworks used within the project.
     - `ISO 7001 notes.md`- file with key notes about ISO 7001 framework
     - `NCSF CAF notes.md`- file with key notes about NCSF CAF framework
+    - `Individual report on Project.docx`- word document explaining process and reflections on the project
