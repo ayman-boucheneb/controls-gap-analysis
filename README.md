@@ -1,4 +1,4 @@
-# Controls Gap Analysis — Hammersmith & Fulham Council 🛡️
+# Controls Gap Analysis - Hammersmith & Fulham Council 🛡️
 > An independent audit and assurance exercise assessing how a real London borough manages its cybersecurity, measured against the NCSC Cyber Assessment Framework and ISO 27001, using publicly available information only.
 
 ---
